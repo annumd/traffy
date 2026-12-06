@@ -12,9 +12,10 @@ CONFIG_FILE = "simulation/run.sumocfg"
 
 # These are examples. Replace them with the IDs from your network.
 TRAFFIC_LIGHT_ID = "J0"
-NS_LANES = ["north_in_0", "south_in_0"]
-EW_LANES = ["east_in_0", "west_in_0"]
-
+#NS_LANES = ["north_in_0", "south_in_0"]
+#EW_LANES = ["east_in_0", "west_in_0"]
+NS_LANES = ["-E0_0", "-E2_0"]
+EW_LANES = ["-E1_0", "-E3_0"]
 # These phase numbers must match your traffic light in NetEdit:
 # 0 = North-South green, 1 = North-South yellow,
 # 2 = East-West green, 3 = East-West yellow.
