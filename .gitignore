@@ -1,0 +1,25 @@
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Machine learning model weights
+*.pt
+*.pth
+*.onnx
+
+# Datasets and training outputs
+datasets/
+runs/
+outputs/
+
+# IDE files
+.vscode/
+
+# Environment variables and secrets
+.env
